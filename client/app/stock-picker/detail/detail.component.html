@@ -1,0 +1,13 @@
+<div id="stock-picker-detail">
+  <top-toolbar></top-toolbar>
+  <div class="container">
+    <div class="row-top">
+      <mat-card>
+        <candlestick [symbolCode]="symbol"></candlestick>
+      </mat-card>
+    </div>
+    <div class="row-bottom">
+      <stat-models [symbolCode]="symbol"></stat-models>
+    </div>
+  </div>
+</div>

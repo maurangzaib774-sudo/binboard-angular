@@ -1,0 +1,21 @@
+language: node_js
+node_js:
+- v4
+- v5
+- v6
+addons:
+  apt:
+    sources:
+    - ubuntu-toolchain-r-test
+    packages:
+    - gcc-4.8
+    - g++-4.8 
+script:
+  - npm test -- -i asdfasdf--coverage
+  - ng build
+  - ng test
+env:
+  global:
+  - CXX=g++-4.8
+  - MASTER_KEY=masterKey
+  - JWT_SECRET=jwtSecret
